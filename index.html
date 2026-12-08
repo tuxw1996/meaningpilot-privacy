@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>MeaningPilot AI · 隐私政策 / Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 56px) 24px;
+      max-width: 76ch;
+      font: 1rem/1.7 system-ui, sans-serif;
+    }
+    h1, h2, h3 { line-height: 1.3; }
+    h2 { margin-top: 2rem; }
+    a { color: LinkText; }
+    nav { margin-block: 1rem 2rem; }
+    section + section { margin-top: 3rem; border-top: 1px solid GrayText; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MeaningPilot AI</h1>
+    <nav aria-label="语言 / Language">
+      <a href="#zh">简体中文</a> · <a href="#en" lang="en">English</a>
+    </nav>
+
+    <section id="zh" aria-labelledby="zh-title">
+      <h2 id="zh-title">隐私政策</h2>
+      <p>更新日期 <time datetime="2026-11-18">2026 年 11 月 18 日</time></p>
+      <p>MeaningPilot AI 帮助你翻译和理解网页、YouTube 字幕和 X 帖子。扩展默认使用 Chrome 本机翻译。我们不收集遥测数据，也不出售用户数据或将其用于广告、画像或授信。</p>
+
+      <h3>读取网页与本机处理</h3>
+      <p>扩展在你激活当前页面后读取可见正文、选区或普通文本输入框中的内容。你明确开启网站自动翻译后，扩展会在以后访问该网站时按规则处理正文。轻量浮球只读取显示和翻译开关状态，点击翻译后才启动正文处理。X 阅读功能从当前页面读取可见帖子的正文、作者、时间、链接和已有译文。</p>
+      <p>Chrome 本机翻译在设备上处理文本。Chrome 首次使用某一语言对时可能从 Google 下载语言包。该下载请求不包含你的待翻译文本。</p>
+
+      <h3>你选择启用的联网功能</h3>
+      <ul>
+        <li>云端翻译将待翻译的网页文字、选区、普通文本框内容或字幕，以及语言信息，直接发送到你配置的 DeepSeek、OpenAI、Google Gemini、Groq、Azure AI Translator 或 OpenAI 兼容接口。云端模式也适用于已授权的自动翻译。</li>
+        <li>点击 AI 解读、摘要、追问、X 帖子解释、线程总结或收藏整理时，扩展会向你配置的生成式服务发送相应内容及必要上下文，例如正文片段、问题、页面标题或 URL，以及帖子作者、时间和链接。支持 DeepSeek、OpenAI、Google Gemini、Groq 和 OpenAI 兼容接口。Chrome 本机翻译和 Azure 标准翻译不执行这些生成式功能。</li>
+        <li>配置豆包语音并点击朗读时，该段原文经 HTTPS 直接发给火山引擎豆包语音服务。生成的音频用于当前播放。</li>
+        <li>打开 YouTube 字幕时间轴时，扩展可向 YouTube 请求当前视频的字幕。若你手动选择 Supadata 重试，扩展会把由视频 ID 组成的公开 URL 发送给 Supadata 查询已有字幕。使用云端翻译时，需要翻译的字幕文字也会发送到你配置的翻译服务。</li>
+      </ul>
+      <p>这些服务直接收到完成其功能所需的请求，也可能看到常规连接信息和你为该服务提供的 API Key。服务商的隐私、保留和计费规则适用。网页翻译、AI 阅读、朗读和 YouTube 字幕请求均不经过 MeaningPilot 中转服务器。</p>
+
+      <h3>YouTube 本机音频识别</h3>
+      <p>只有在你启动本地字幕并授权后，扩展才会捕获当前标签页的音频交给本机 Whisper 处理。首次使用时，扩展从 Hugging Face 下载固定版本的模型权重，下载请求不附带音频、字幕或正文。音频和转写用于当前会话。若你启用了云端字幕翻译，交给服务商的是待翻译的字幕文字。</p>
+
+      <h3>本机存储与删除</h3>
+      <p>Chrome 在本机保存功能偏好、你允许的网站来源、API 配置与密钥、浮球位置，以及你主动收藏的 X 帖子和整理结果。当前标签页近期 X 译文会临时保存在浏览器的会话内存。其他未收藏的网页正文、翻译和 AI 结果用于当前页面或会话。模型权重保存在 Chrome Cache Storage。</p>
+      <p>你可以在设置中删除收藏、API 配置和本地模型，并在 Chrome 中撤销网站权限。卸载扩展会清除其本机存储。</p>
+
+      <h3>Chrome 网上应用店的有限使用要求</h3>
+      <p>MeaningPilot AI 对用户数据的使用和传输遵守 Chrome 网上应用店《用户数据政策》，包括其中的有限使用（Limited Use）要求。</p>
+      <p>隐私问题可通过 Chrome 网上应用店条目中的开发者联系渠道提出。</p>
+    </section>
+
+    <section id="en" lang="en" aria-labelledby="en-title">
+      <h2 id="en-title">Privacy Policy</h2>
+      <p>Updated <time datetime="2026-11-18">November 18, 2026</time></p>
+      <p>MeaningPilot AI helps you translate and understand webpages, YouTube captions, and X posts. Translation uses Chrome’s on-device translator by default. We collect no telemetry, sell no user data, and use no user data for advertising, profiling, or credit decisions.</p>
+
+      <h3>Page access and on-device processing</h3>
+      <p>When you activate the extension on a page, it can read visible article text, your selection, or text in supported plain-text fields. If you enable automatic translation for a website, the extension can process text on future visits to that site. The floating button reads display preferences and translation status. Page-text processing begins when you activate translation. X reading tools read visible post text, authors, timestamps, links, and available translations from the current page.</p>
+      <p>Chrome processes on-device translations locally. It may download a language pack from Google the first time you use a language pair. The language-pack request contains no text to translate.</p>
+
+      <h3>Online features you choose to use</h3>
+      <ul>
+        <li>Cloud translation sends text from the current webpage, selection, supported text field, or captions, along with language information, directly to the DeepSeek, OpenAI, Google Gemini, Groq, Azure AI Translator, or OpenAI-compatible endpoint you configure. This includes automatic translation for websites you authorize.</li>
+        <li>When you request an explanation, summary, follow-up answer, X post or thread analysis, or AI organization of a saved post, the extension sends the relevant text and context to the generative provider you configure. This can include your question, selected text, page title or URL, and post authors, timestamps, or links. Supported providers include DeepSeek, OpenAI, Google Gemini, Groq, and OpenAI-compatible endpoints.</li>
+        <li>When you configure and activate read-aloud, the extension sends the selected paragraph to Volcano Engine’s Doubao speech service. The generated audio plays in the current session.</li>
+        <li>Opening the YouTube transcript can request captions for the current video from YouTube. If you choose to retry through Supadata, the extension sends a public URL containing the video ID to Supadata to retrieve existing captions. Cloud caption translation sends the caption text to the configured translation provider.</li>
+      </ul>
+      <p>These services receive the data needed for your request and may receive ordinary connection metadata and the API key you supply for that service. Their privacy, retention, and billing terms apply. Web translation, AI reading, read-aloud, and YouTube caption requests go directly to the relevant service.</p>
+
+      <h3>On-device YouTube audio recognition</h3>
+      <p>When you start and authorize local captions, the extension captures audio from the current tab and transcribes it on your device using Whisper. On first use, it downloads pinned model weights from Hugging Face. Model downloads contain no audio, captions, or page text. Audio and the transcript are held for the current session. If you enable cloud caption translation, the translation provider receives the text of the captions to translate.</p>
+
+      <h3>Local storage and deletion</h3>
+      <p>Chrome stores preferences, authorized site origins, API configuration and keys, the floating button position, and the X posts you choose to save with their organization results. Recent X translations for the current tab are retained temporarily in browser session memory. Other unsaved page text, translations, and AI results are used in the current page or session. Model weights are stored in Chrome Cache Storage.</p>
+      <p>Remove saved posts, API settings, and local models through extension settings. Revoke site access in Chrome. Uninstalling the extension removes its local storage.</p>
+
+      <h3>Chrome Web Store Limited Use</h3>
+      <p>MeaningPilot AI uses and transfers user data in accordance with the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+      <p>Use the developer contact listed on the Chrome Web Store item for privacy questions.</p>
+    </section>
+  </main>
+</body>
+</html>
